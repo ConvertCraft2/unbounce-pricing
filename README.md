@@ -1,5 +1,6 @@
 # Unbounce Pricing: Plans, Costs & Is It Worth It?
 
+
 *Last updated: December 28, 2026. All prices are in US dollars.*
 
 *Disclosure: This article contains affiliate links. If you sign up through them, we may earn a commission at no extra cost to you.*
